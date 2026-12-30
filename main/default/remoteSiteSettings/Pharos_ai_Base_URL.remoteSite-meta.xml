@@ -3,5 +3,5 @@
     <description>Pharos.ai callback URL in this org</description>
     <disableProtocolSecurity>false</disableProtocolSecurity>
     <isActive>true</isActive>
-    <url>https://228411t.my.salesforce.com</url>
+    <url>https://sprt.my.salesforce.com</url>
 </RemoteSiteSetting>
