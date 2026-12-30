@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RemoteSiteSetting xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Pharos.ai login URL for connected org SPR T - production (00DWs00000W3TMP)</description>
+    <disableProtocolSecurity>false</disableProtocolSecurity>
+    <isActive>true</isActive>
+    <url>https://sprs.my.salesforce.com</url>
+</RemoteSiteSetting>
